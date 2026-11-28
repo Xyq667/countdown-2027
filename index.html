@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#04060a">
+  <title>2027.01.20 05:00</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/chakra-petch-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <canvas id="layer-main" class="bg-layer"></canvas>
+    <div class="vignette"></div>
+  </div>
+
+  <main class="stage">
+    <div class="countdown-shell">
+      <div id="countdown" class="countdown" role="timer" aria-live="off">
+        <span class="unit" data-unit="days"><span class="digit">0</span><span class="digit">0</span><span class="digit">0</span></span>
+        <span class="colon" aria-hidden="true">:</span>
+        <span class="unit" data-unit="hours"><span class="digit">0</span><span class="digit">0</span></span>
+        <span class="colon" aria-hidden="true">:</span>
+        <span class="unit" data-unit="minutes"><span class="digit">0</span><span class="digit">0</span></span>
+        <span class="colon" aria-hidden="true">:</span>
+        <span class="unit" data-unit="seconds"><span class="digit">0</span><span class="digit">0</span></span>
+      </div>
+      <div class="glitch-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
